@@ -12,7 +12,7 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1129,
+  "chain_id": 1318,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -45,7 +45,7 @@
       "./configure --prefix=/opt/node",
       "make -j\"$(nproc)\"",
       "make install",
-      "/opt/node/bin/node -v | grep -qx v26.13.1 && /opt/node/bin/node /opt/node/lib/node_modules/npm/bin/npm-cli.js -v | grep -qx 11.21.2",
+      "/opt/node/bin/node -v | grep -qx v26.14.0 && /opt/node/bin/node /opt/node/lib/node_modules/npm/bin/npm-cli.js -v | grep -qx 11.21.2",
       "/opt/node/bin/node -e \"const c=require('crypto');if(c.createHash('sha256').update('readystack').digest('hex').length!==64)process.exit(1);if(new Intl.DateTimeFormat('de-DE',{month:'long'}).format(new Date(Date.UTC(2026,10,8)))!=='November')process.exit(1)\""
     ],
     "build_packages": [
@@ -55,18 +55,18 @@
     ],
     "build_system": "make",
     "builder_image": "ubuntu:24.04",
-    "commit": "e9c277643b0249c50f6e6de5413be8a88ea11b6a",
-    "commit_epoch": 1794336063,
+    "commit": "193c052e408b17c35a6c867858c16bcdfe89f5da",
+    "commit_epoch": 1795276659,
     "install_prefix": "/opt/node",
-    "ref": "v26.13.1",
+    "ref": "v26.14.0",
     "repo": "https://github.com/nodejs/node",
-    "source_date_epoch": 1795159451,
+    "source_date_epoch": 1796095379,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 26.13.1-CE-ubuntu24.04-r2 was cut (2026-11-20T07:24:11Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e9c277643b02, dated 2026-11-10T18:41:03Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 26.14.0-CE-ubuntu24.04-r1 was cut (2026-12-01T03:22:59Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 193c052e408b, dated 2026-11-21T15:57:39Z (source.commit_epoch).",
     "source_prep": [
       "python3 -c \"import urllib.request; urllib.request.urlretrieve('https://registry.npmjs.org/npm/-/npm-11.21.2.tgz', '/tmp/npm.tgz')\" && echo '8ad8563b81e71b90ef405b140bccf3ba9b5e7884ab210bd49ee4e2f4bc6f61f5  /tmp/npm.tgz' | sha256sum -c - && rm -rf deps/npm && mkdir deps/npm && tar -xzf /tmp/npm.tgz --strip-components=1 -C deps/npm && rm -f /tmp/npm.tgz && grep -q '\"version\": \"11.21.2\"' deps/npm/package.json && grep -q '\"version\": \"6.29.1\"' deps/npm/node_modules/undici/package.json && grep -q '\"version\": \"5.0.12\"' deps/npm/node_modules/brace-expansion/package.json"
     ],
     "vendored_deps": true
   },
-  "version": "26.13.1"
+  "version": "26.14.0"
 }

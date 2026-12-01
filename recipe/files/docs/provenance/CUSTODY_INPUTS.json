@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "nodejs",
   "repo": "https://github.com/nodejs/node",
-  "ref": "v26.13.1",
-  "commit": "e9c277643b0249c50f6e6de5413be8a88ea11b6a",
+  "ref": "v26.14.0",
+  "commit": "193c052e408b17c35a6c867858c16bcdfe89f5da",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,
