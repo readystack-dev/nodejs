@@ -2,17 +2,17 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fnodejs-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/nodejs) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/nodejs)](https://hub.docker.com/r/readystack/nodejs) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/nodejs) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fnodejs-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/nodejs) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/nodejs)](https://hub.docker.com/r/readystack/nodejs) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-B%20%2872%25%29-2ea44f)](https://readystack.dev/products/nodejs) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
 
 # Node.js: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/nodejs:26.14.0-CE-ubuntu24.04-r1`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/nodejs:26.14.0-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [26.14.0-CE-ubuntu24.04-r1](https://github.com/readystack-dev/nodejs/releases/tag/26.14.0-CE-ubuntu24.04-r1)
-- Image: [`docker.io/readystack/nodejs:26.14.0-CE-ubuntu24.04-r1`](https://hub.docker.com/r/readystack/nodejs/tags), manifest digest `sha256:04bb0b509204eaccf97f06bd551d0120d9b819b832a01220de3b6b0683edfddd`
+- Release: [26.14.0-CE-ubuntu24.04-r2](https://github.com/readystack-dev/nodejs/releases/tag/26.14.0-CE-ubuntu24.04-r2)
+- Image: [`docker.io/readystack/nodejs:26.14.0-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/nodejs/tags), manifest digest `sha256:284ad9db76e991d23653ada9c609d00277393483866e75ae759b4acd8533cf67`
 - Product page: https://readystack.dev/products/nodejs
 - Source and build recipe: https://readystack.dev/products/nodejs/recipe
-- Build trail: https://readystack.dev/products/nodejs/trail/26.14.0-CE-ubuntu24.04-r1
+- Build trail: https://readystack.dev/products/nodejs/trail/26.14.0-CE-ubuntu24.04-r2
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=nodejs
 
 ## The image
@@ -21,12 +21,13 @@ A language runtime image: use it as the FROM base of your own image, or run a sc
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-01 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **B** (72%), graded 2026-12-06 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+  - 20 fixable critical/high vulnerabilities (20 high) in 1 package, e.g. tar 7.5.22 (fixed in 7.5.24).
   - Docker Scout counts 83 packages with copyleft licences (GPL, LGPL, MPL), all of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`node`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-01; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-12-06; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/nodejs.
@@ -35,7 +36,7 @@ Node.js is distributed under its upstream licence (MIT); the kit contains upstre
 
 ## Download
 
-From the [26.14.0-CE-ubuntu24.04-r1 release](https://github.com/readystack-dev/nodejs/releases/tag/26.14.0-CE-ubuntu24.04-r1): `ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r1.tar.gz` (505.3 MB), SHA-256 `e0b262133041bb49b3847b2bca146a72e16d9f711d0d12f99c80240c85f4954b`.
+From the [26.14.0-CE-ubuntu24.04-r2 release](https://github.com/readystack-dev/nodejs/releases/tag/26.14.0-CE-ubuntu24.04-r2): `ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r2.tar.gz` (502.5 MB), SHA-256 `1d02ca3cf6bc2527fc92fb8e870f0fe751d8e87a0e6b3a7352f220022e5e41a8`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -47,18 +48,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r1.rebuild.json.sigstore ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r1.rebuild.json
+  --bundle ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r2.rebuild.json.sigstore ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r2.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r1.tar.gz
-cd 26.14.0-CE-ubuntu24.04-r1
+tar -xpzf ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r2.tar.gz
+cd 26.14.0-CE-ubuntu24.04-r2
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r1.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-nodejs-26.14.0-CE-ubuntu24.04-r2.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

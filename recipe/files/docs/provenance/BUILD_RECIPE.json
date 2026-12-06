@@ -1,14 +1,14 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "nodejs",
-  "image": "readystack/nodejs:26.14.0-CE-ubuntu24.04-r1",
+  "image": "readystack/nodejs:26.14.0-CE-ubuntu24.04-r2",
   "build_method": "source-rebuild-c",
   "source": {
     "repo": "https://github.com/nodejs/node",
     "ref": "v26.14.0",
     "commit": "193c052e408b17c35a6c867858c16bcdfe89f5da",
-    "source_date_epoch": 1796095379,
-    "source_date_epoch_provenance": "the time release 26.14.0-CE-ubuntu24.04-r1 was cut (2026-12-01T03:22:59Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 193c052e408b, dated 2026-11-21T15:57:39Z (source.commit_epoch).",
+    "source_date_epoch": 1796194211,
+    "source_date_epoch_provenance": "the time release 26.14.0-CE-ubuntu24.04-r2 was cut (2026-12-02T06:50:11Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 193c052e408b, dated 2026-11-21T15:57:39Z (source.commit_epoch).",
     "build_system": "make",
     "builder_image": "ubuntu:24.04",
     "build_packages": [

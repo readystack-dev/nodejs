@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796095379,
-    "tree_hash": "sha256:c56d6c0ceedbe46bde5b32e10511690aa2101ddb553cda1c2ffc9ac1747426b0"
+    "source_date_epoch": 1796194211,
+    "tree_hash": "sha256:08fee1a6f39f8cb4d4592fc3e9a7d279703eab65e6042a4760fdb19834cc0c27"
   },
   "probe": {
     "skip": "this image is a language runtime with no long-running service; the digest match above proves the rebuild, and `docker run --rm <image> node -v` runs it"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:cc544e80819b9cc3ef0b13d8b7bdec651d851a706c0abe5c3a6857ca0e1cd151",
-    "image_manifest_digest": "sha256:04bb0b509204eaccf97f06bd551d0120d9b819b832a01220de3b6b0683edfddd",
-    "name": "docker.io/readystack/nodejs:26.14.0-CE-ubuntu24.04-r1"
+    "config_digest": "sha256:fcf48f72887f4c3f8e63867b67f55977c16da816fbc702aaa4fb6e9aef646dc1",
+    "image_manifest_digest": "sha256:284ad9db76e991d23653ada9c609d00277393483866e75ae759b4acd8533cf67",
+    "name": "docker.io/readystack/nodejs:26.14.0-CE-ubuntu24.04-r2"
   }
 }

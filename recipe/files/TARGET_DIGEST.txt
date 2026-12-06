@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:04bb0b509204eaccf97f06bd551d0120d9b819b832a01220de3b6b0683edfddd
-config_digest=sha256:cc544e80819b9cc3ef0b13d8b7bdec651d851a706c0abe5c3a6857ca0e1cd151
-tag=readystack/nodejs:26.14.0-CE-ubuntu24.04-r1
+image_manifest_digest=sha256:284ad9db76e991d23653ada9c609d00277393483866e75ae759b4acd8533cf67
+config_digest=sha256:fcf48f72887f4c3f8e63867b67f55977c16da816fbc702aaa4fb6e9aef646dc1
+tag=readystack/nodejs:26.14.0-CE-ubuntu24.04-r2
 probe_port=80
 probe_path=/
 probe_timeout=180

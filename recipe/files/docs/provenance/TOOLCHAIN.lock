@@ -9,25 +9,216 @@
       "min_version": "2.39-0ubuntu8.12",
       "package": "libc-bin",
       "reason": "UBUNTU-CVE-2026-84243: libc-bin 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+    },
+    {
+      "min_version": "1:2.39.3-9ubuntu6.7",
+      "package": "bsdutils",
+      "reason": "USN-9444-1 (util-linux): bsdutils 1:2.39.3-9ubuntu6.6 -> 1:2.39.3-9ubuntu6.7 (chain 1345 verdict, OSV cross-check)"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "libssl3t64",
+      "reason": "USN-9466-1 (OpenSSL): libssl3t64 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18 (chain 1345 verdict, OSV cross-check)"
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1318,
+  "chain_id": 1345,
   "dep_bumps": [],
-  "expected_residuals": [],
+  "expected_residuals": [
+    {
+      "cve": "CVE-2026-140230",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140231",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140234",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140235",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140236",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140238",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140239",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140240",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140241",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140242",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140244",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140245",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140246",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140247",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140248",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140249",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140250",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140251",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140252",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict: tar 7.5.22, 0C 19H)",
+      "severity": "high"
+    },
+    {
+      "cve": "CVE-2026-140229",
+      "disposition": "open-no-upstream-release",
+      "notes": "bundled inside npm 12.x; fixed only in tar 8.0.0; see accept_documented_residuals.justification",
+      "package": "tar",
+      "purl": "pkg:npm/tar@7.5.22",
+      "scanner": "Docker Scout (chain 1345 verdict 2026-12-06 07:10Z: tar 7.5.22, 0C 20H)",
+      "severity": "high"
+    }
+  ],
   "images": [
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -60,9 +251,9 @@
     "install_prefix": "/opt/node",
     "ref": "v26.14.0",
     "repo": "https://github.com/nodejs/node",
-    "source_date_epoch": 1796095379,
+    "source_date_epoch": 1796194211,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 26.14.0-CE-ubuntu24.04-r1 was cut (2026-12-01T03:22:59Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 193c052e408b, dated 2026-11-21T15:57:39Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 26.14.0-CE-ubuntu24.04-r2 was cut (2026-12-02T06:50:11Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 193c052e408b, dated 2026-11-21T15:57:39Z (source.commit_epoch).",
     "source_prep": [
       "python3 -c \"import urllib.request; urllib.request.urlretrieve('https://registry.npmjs.org/npm/-/npm-11.21.2.tgz', '/tmp/npm.tgz')\" && echo '8ad8563b81e71b90ef405b140bccf3ba9b5e7884ab210bd49ee4e2f4bc6f61f5  /tmp/npm.tgz' | sha256sum -c - && rm -rf deps/npm && mkdir deps/npm && tar -xzf /tmp/npm.tgz --strip-components=1 -C deps/npm && rm -f /tmp/npm.tgz && grep -q '\"version\": \"11.21.2\"' deps/npm/package.json && grep -q '\"version\": \"6.29.1\"' deps/npm/node_modules/undici/package.json && grep -q '\"version\": \"5.0.12\"' deps/npm/node_modules/brace-expansion/package.json"
     ],
